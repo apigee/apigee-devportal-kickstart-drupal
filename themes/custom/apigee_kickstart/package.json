@@ -25,6 +25,10 @@
     "axios": "^1.7.4",
     "postcss-selector-parser": "^7.1.6",
     "send": "^0.19.0",
-    "serve-static": "^1.16.2"
+    "serve-static": "^1.16.2",
+    "uuid": "^11.1.1",
+    "webpack-dev-server": "^5.2.6",
+    "websocket-driver": "^0.8.3",
+    "ws": "^8.23.0"
   }
 }
