@@ -42,7 +42,6 @@ default:
     -
       value: "<p>Enables voice and messaging services for internal and external client lists.</p>\r\n"
       format: basic_html
-      summary: ''
   field_apidoc_fetched_timestamp:
     -
       value: 1587191891
