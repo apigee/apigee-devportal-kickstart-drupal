@@ -3,10 +3,10 @@
   "description": "A theme based on Radix.",
   "private": true,
   "scripts": {
-    "dev": "mix",
-    "watch": "mix watch",
-    "hot": "mix watch --hot",
-    "production": "mix --production"
+    "dev": "node ./scripts/mix-glob-compat.js",
+    "watch": "node ./scripts/mix-glob-compat.js watch",
+    "hot": "node ./scripts/mix-glob-compat.js watch --hot",
+    "production": "node ./scripts/mix-glob-compat.js --production"
   },
   "devDependencies": {
     "bootstrap": "^5.3",
@@ -23,6 +23,8 @@
   },
   "overrides": {
     "axios": "^1.7.4",
+    "css-what": "^8.1.0",
+    "glob": "^14.0.6",
     "postcss-selector-parser": "^7.1.6",
     "send": "^0.19.0",
     "serve-static": "^1.16.2",
