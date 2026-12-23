@@ -41,7 +41,6 @@ default:
     -
       value: "<p>Identify your customers and personalize service offerings.</p>\r\n"
       format: basic_html
-      summary: ''
   field_apidoc_fetched_timestamp:
     -
       value: 1587191891

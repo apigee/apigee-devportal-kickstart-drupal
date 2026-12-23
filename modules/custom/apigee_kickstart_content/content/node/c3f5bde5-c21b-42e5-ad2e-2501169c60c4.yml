@@ -42,7 +42,6 @@ default:
     -
       value: "<p>Provides geographic linked data.</p>\r\n"
       format: basic_html
-      summary: ''
   field_apidoc_fetched_timestamp:
     -
       value: 1587191891

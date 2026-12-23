@@ -19,14 +19,12 @@ bundle: freeform_doc
 mode: default
 content:
   body:
-    type: text_textarea_with_summary
+    type: text_textarea
     weight: 1
     region: content
     settings:
       rows: 3
-      summary_rows: 2
       placeholder: ''
-      show_summary: false
     third_party_settings: {  }
   created:
     type: datetime_timestamp

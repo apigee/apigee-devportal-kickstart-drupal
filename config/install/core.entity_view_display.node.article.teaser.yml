@@ -17,7 +17,7 @@ bundle: article
 mode: teaser
 content:
   body:
-    type: text_summary_or_trimmed
+    type: text_trimmed
     weight: 2
     region: content
     settings:
