@@ -2,9 +2,6 @@
   "name": "apigee_kickstart",
   "description": "A theme based on Radix.",
   "private": true,
-  "engines": {
-    "node": ">=20.19.0"
-  },
   "scripts": {
     "dev": "node ./scripts/mix-glob-compat.js",
     "watch": "node ./scripts/mix-glob-compat.js watch",
