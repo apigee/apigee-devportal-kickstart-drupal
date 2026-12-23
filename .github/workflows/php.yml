@@ -23,24 +23,18 @@ jobs:
       matrix:
         experimental: [false]
         php-version:
-          - "8.2"
           - "8.3"
           - "8.4"
           - "8.5"
         drupal-core:
           # Should update the following as the minimum supported version from Drupal.org
-          - "10.6.x"
-          - "11.3.x"
-        exclude:
-           - php-version: "8.2"
-             drupal-core: "11.3.x"
-           - php-version: "8.5"
-             drupal-core: "10.6.x"
+          - "11.4.x"
+          - "11.5.x"
 
     steps:
 
     - name: "Install PHP"
-      uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+      uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
       with:
         coverage: "none"
         php-version: "${{ matrix.php-version }}"
@@ -74,12 +68,6 @@ jobs:
         composer require wikimedia/composer-merge-plugin
         composer config --json extra.merge-plugin.require '["profiles/contrib/apigee_devportal_kickstart/composer.json"]'
         composer config --unset platform.php
-        
-        # Drupal 10 still has Forum and Tour in core.
-        if [[ "${{ matrix.drupal-core }}" == 10.* ]]; then
-          jq '.replace += {"drupal/forum": "*", "drupal/tour": "*"}' composer.json > tmp.json && mv tmp.json composer.json
-        fi
-
         composer update --with-all-dependencies
         composer require --dev phpspec/prophecy-phpunit:^2
 
